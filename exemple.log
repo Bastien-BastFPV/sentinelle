@@ -1,600 +1,600 @@
-2026-11-30 06:43:42 WARN Utilisation mémoire à 91%
-2026-11-30 06:43:50 INFO Connexion réussie pour user admin
-2026-11-30 06:44:06 WARN Certificat expire dans 10 jours
-2026-11-30 06:44:17 ERROR Timeout de la base de données après 1862ms
-2026-11-30 06:44:22 WARN Utilisation mémoire à 78%
-2026-11-30 06:44:28 INFO Requête traitée en 2605ms
-2026-11-30 06:44:38 WARN Utilisation mémoire à 61%
-2026-11-30 06:44:48 WARN Utilisation mémoire à 64%
-2026-11-30 06:44:57 WARN Certificat expire dans 19 jours
-2026-11-30 06:45:04 timeout during handshake with api-gateway
-2026-11-30 06:45:24 INFO Connexion réussie pour user alice
-2026-11-30 06:45:43 WARN Certificat expire dans 13 jours
-2026-11-30 06:45:52 ERROR Connexion refusée pour user bob
-2026-11-30 06:46:09 INFO Connexion réussie pour user backup
-2026-11-30 06:46:22 INFO Fichier error.log sauvegardé
-2026-11-30 06:46:41 Failed password for admin from 192.168.1.91
-2026-11-30 06:46:49 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 06:47:03 INFO Fichier auth.log sauvegardé
-2026-11-30 06:47:16 INFO Connexion réussie pour user admin
-2026-11-30 06:47:26 INFO Fichier syslog sauvegardé
-2026-11-30 06:47:40 INFO Fichier syslog sauvegardé
-2026-11-30 06:47:58 WARN Certificat expire dans 15 jours
-2026-11-30 06:48:12 INFO Service ssh démarré
-2026-11-30 06:48:25 INFO Connexion réussie pour user alice
-2026-11-30 06:48:38 ERROR Timeout de la base de données après 4099ms
-2026-11-30 06:48:57 WARN Certificat expire dans 13 jours
-2026-11-30 06:49:12 WARN Utilisation mémoire à 88%
-2026-11-30 06:49:21 WARN Certificat expire dans 6 jours
-2026-11-30 06:49:33 WARN Certificat expire dans 15 jours
-2026-11-30 06:49:51 INFO Requête traitée en 1022ms
-2026-11-30 06:49:59 INFO Service redis démarré
-2026-11-30 06:50:07 WARN Certificat expire dans 18 jours
-2026-11-30 06:50:23 WARN Certificat expire dans 22 jours
-2026-11-30 06:50:33 ERROR Fichier introuvable : /var/log/syslog
-2026-11-30 06:50:38 INFO Service cron démarré
-2026-11-30 06:50:48 INFO Requête traitée en 4240ms
-2026-11-30 06:51:03 Failed password for root from 10.0.0.129
-2026-11-30 06:51:12 INFO Fichier error.log sauvegardé
-2026-11-30 06:51:19 timeout during handshake with db-primary
-2026-11-30 06:51:29 WARN Utilisation mémoire à 69%
-2026-11-30 06:51:37 WARN Utilisation mémoire à 80%
-2026-11-30 06:51:48 INFO Requête traitée en 1259ms
-2026-11-30 06:51:59 ERROR Timeout de la base de données après 1893ms
-2026-11-30 06:52:06 INFO Connexion réussie pour user alice
-2026-11-30 06:52:15 INFO Connexion réussie pour user admin
-2026-11-30 06:52:34 INFO Connexion réussie pour user backup
-2026-11-30 06:52:41 WARN Utilisation mémoire à 99%
-2026-11-30 06:52:48 WARN Certificat expire dans 20 jours
-2026-11-30 06:53:05 INFO Fichier syslog sauvegardé
-2026-11-30 06:53:17 INFO Fichier auth.log sauvegardé
-2026-11-30 06:53:22 INFO Fichier access.log sauvegardé
-2026-11-30 06:53:34 INFO Requête traitée en 4591ms
-2026-11-30 06:53:53 Failed password for bob from 192.168.1.130
-2026-11-30 06:54:13 WARN Certificat expire dans 10 jours
-2026-11-30 06:54:27 INFO Fichier syslog sauvegardé
-2026-11-30 06:54:38 Failed password for admin from 192.168.1.51
-2026-11-30 06:54:45 WARN Utilisation mémoire à 77%
-2026-11-30 06:54:52 WARN Utilisation mémoire à 86%
-2026-11-30 06:54:59 WARN Certificat expire dans 24 jours
-2026-11-30 06:55:15 INFO Service cron démarré
-2026-11-30 06:55:33 timeout waiting for response from cache-01
-2026-11-30 06:55:51 INFO Requête traitée en 1281ms
-2026-11-30 06:56:05 timeout waiting for response from db-replica
-2026-11-30 06:56:13 INFO Service redis démarré
-2026-11-30 06:56:26 INFO Requête traitée en 2480ms
-2026-11-30 06:56:34 WARN Utilisation mémoire à 91%
-2026-11-30 06:56:52 INFO Requête traitée en 482ms
-2026-11-30 06:57:03 INFO Service redis démarré
-2026-11-30 06:57:08 INFO Fichier error.log sauvegardé
-2026-11-30 06:57:26 timeout waiting for response from db-primary
-2026-11-30 06:57:38 INFO Requête traitée en 2401ms
-2026-11-30 06:57:52 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 06:58:03 INFO Requête traitée en 4344ms
-2026-11-30 06:58:17 WARN Certificat expire dans 23 jours
-2026-11-30 06:58:37 WARN Utilisation mémoire à 85%
-2026-11-30 06:58:48 INFO Service postgresql démarré
-2026-11-30 06:58:56 INFO Connexion réussie pour user backup
-2026-11-30 06:59:03 INFO Requête traitée en 180ms
-2026-11-30 06:59:20 WARN Utilisation mémoire à 64%
-2026-11-30 06:59:34 ERROR Timeout de la base de données après 3510ms
-2026-11-30 06:59:52 Failed password for root from 10.0.0.26
-2026-11-30 07:00:10 WARN Utilisation mémoire à 88%
-2026-11-30 07:00:26 timeout waiting for response from db-replica
-2026-11-30 07:00:35 INFO Connexion réussie pour user alice
-2026-11-30 07:00:52 timeout waiting for response from db-replica
-2026-11-30 07:01:05 timeout waiting for response from db-replica
-2026-11-30 07:01:11 Failed password for root from 192.168.1.108
-2026-11-30 07:01:26 INFO Requête traitée en 4651ms
-2026-11-30 07:01:46 INFO Connexion réussie pour user root
-2026-11-30 07:01:51 WARN Certificat expire dans 4 jours
-2026-11-30 07:02:06 INFO Connexion réussie pour user backup
-2026-11-30 07:02:25 timeout waiting for response from cache-01
-2026-11-30 07:02:32 WARN Utilisation mémoire à 71%
-2026-11-30 07:02:45 INFO Fichier auth.log sauvegardé
-2026-11-30 07:02:51 WARN Certificat expire dans 29 jours
-2026-11-30 07:03:04 WARN Certificat expire dans 29 jours
-2026-11-30 07:03:18 WARN Certificat expire dans 6 jours
-2026-11-30 07:03:27 INFO Fichier syslog sauvegardé
-2026-11-30 07:03:46 WARN Certificat expire dans 12 jours
-2026-11-30 07:03:58 WARN Utilisation mémoire à 73%
-2026-11-30 07:04:04 INFO Requête traitée en 2757ms
-2026-11-30 07:04:15 INFO Requête traitée en 1195ms
-2026-11-30 07:04:22 ERROR Timeout de la base de données après 1125ms
-2026-11-30 07:04:33 timeout waiting for response from storage-02
-2026-11-30 07:04:40 WARN Utilisation mémoire à 89%
-2026-11-30 07:04:47 WARN Utilisation mémoire à 74%
-2026-11-30 07:05:02 WARN Utilisation mémoire à 66%
-2026-11-30 07:05:15 Failed password for root from 10.0.0.47
-2026-11-30 07:05:23 WARN Utilisation mémoire à 99%
-2026-11-30 07:05:28 WARN Certificat expire dans 21 jours
-2026-11-30 07:05:41 WARN Certificat expire dans 28 jours
-2026-11-30 07:05:54 WARN Certificat expire dans 15 jours
-2026-11-30 07:06:04 WARN Utilisation mémoire à 88%
-2026-11-30 07:06:23 ERROR Timeout de la base de données après 3043ms
-2026-11-30 07:06:39 Failed password for admin from 192.168.1.67
-2026-11-30 07:06:59 INFO Connexion réussie pour user admin
-2026-11-30 07:07:18 INFO Requête traitée en 1803ms
-2026-11-30 07:07:28 INFO Service nginx démarré
-2026-11-30 07:07:46 timeout during handshake with storage-02
-2026-11-30 07:07:57 INFO Connexion réussie pour user backup
-2026-11-30 07:08:16 WARN Utilisation mémoire à 64%
-2026-11-30 07:08:36 WARN Certificat expire dans 21 jours
-2026-11-30 07:08:41 INFO Connexion réussie pour user alice
-2026-11-30 07:08:46 INFO Connexion réussie pour user backup
-2026-11-30 07:08:56 ERROR Fichier introuvable : /var/log/backup.tar.gz
-2026-11-30 07:09:03 WARN Utilisation mémoire à 81%
-2026-11-30 07:09:19 INFO Service ssh démarré
-2026-11-30 07:09:29 WARN Utilisation mémoire à 99%
-2026-11-30 07:09:38 WARN Certificat expire dans 3 jours
-2026-11-30 07:09:52 WARN Utilisation mémoire à 94%
-2026-11-30 07:10:06 WARN Certificat expire dans 25 jours
-2026-11-30 07:10:18 INFO Connexion réussie pour user admin
-2026-11-30 07:10:36 INFO Connexion réussie pour user alice
-2026-11-30 07:10:41 ERROR Timeout de la base de données après 1773ms
-2026-11-30 07:10:47 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:10:53 INFO Service cron démarré
-2026-11-30 07:11:11 INFO Connexion réussie pour user alice
-2026-11-30 07:11:28 INFO Service ssh démarré
-2026-11-30 07:11:41 INFO Service ssh démarré
-2026-11-30 07:11:52 Failed password for bob from 192.168.1.6
-2026-11-30 07:12:04 INFO Service cron démarré
-2026-11-30 07:12:23 INFO Fichier access.log sauvegardé
-2026-11-30 07:12:41 INFO Service cron démarré
-2026-11-30 07:12:55 ERROR Timeout de la base de données après 3819ms
-2026-11-30 07:13:07 INFO Requête traitée en 4077ms
-2026-11-30 07:13:20 timeout waiting for response from storage-02
-2026-11-30 07:13:31 INFO Requête traitée en 2884ms
-2026-11-30 07:13:49 WARN Utilisation mémoire à 87%
-2026-11-30 07:14:08 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:14:19 INFO Service redis démarré
-2026-11-30 07:14:29 Failed password for backup from 192.168.1.155
-2026-11-30 07:14:45 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:14:56 INFO Service redis démarré
-2026-11-30 07:15:03 ERROR Connexion refusée pour user alice
-2026-11-30 07:15:13 Failed password for admin from 192.168.1.22
-2026-11-30 07:15:30 ERROR Timeout de la base de données après 1612ms
-2026-11-30 07:15:47 INFO Service cron démarré
-2026-11-30 07:16:03 INFO Fichier error.log sauvegardé
-2026-11-30 07:16:18 ERROR Connexion refusée pour user backup
-2026-11-30 07:16:29 ERROR Connexion refusée pour user webmaster
-2026-11-30 07:16:45 timeout waiting for response from cache-01
-2026-11-30 07:16:54 INFO Requête traitée en 3579ms
-2026-11-30 07:17:09 timeout during handshake with api-gateway
-2026-11-30 07:17:18 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:17:34 Failed password for admin from 192.168.1.194
-2026-11-30 07:17:44 INFO Requête traitée en 4327ms
-2026-11-30 07:17:53 WARN Certificat expire dans 9 jours
-2026-11-30 07:18:03 INFO Connexion réussie pour user backup
-2026-11-30 07:18:23 WARN Utilisation mémoire à 79%
-2026-11-30 07:18:39 WARN Utilisation mémoire à 84%
-2026-11-30 07:18:50 INFO Fichier error.log sauvegardé
-2026-11-30 07:18:55 Failed password for root from 10.0.0.150
-2026-11-30 07:19:00 Failed password for root from 10.0.0.6
-2026-11-30 07:19:19 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:19:28 INFO Service cron démarré
-2026-11-30 07:19:33 WARN Certificat expire dans 14 jours
-2026-11-30 07:19:53 WARN Certificat expire dans 16 jours
-2026-11-30 07:20:04 INFO Fichier access.log sauvegardé
-2026-11-30 07:20:19 INFO Fichier access.log sauvegardé
-2026-11-30 07:20:34 INFO Connexion réussie pour user backup
-2026-11-30 07:20:43 ERROR Connexion refusée pour user admin
-2026-11-30 07:20:48 INFO Connexion réussie pour user bob
-2026-11-30 07:21:08 INFO Service cron démarré
-2026-11-30 07:21:19 INFO Service nginx démarré
-2026-11-30 07:21:27 INFO Requête traitée en 4483ms
-2026-11-30 07:21:45 INFO Connexion réussie pour user root
-2026-11-30 07:21:50 WARN Certificat expire dans 22 jours
-2026-11-30 07:22:00 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 07:22:11 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:22:17 Failed password for bob from 192.168.1.8
-2026-11-30 07:22:29 WARN Certificat expire dans 11 jours
-2026-11-30 07:22:41 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:22:55 INFO Fichier syslog sauvegardé
-2026-11-30 07:23:12 INFO Connexion réussie pour user webmaster
-2026-11-30 07:23:22 ERROR Timeout de la base de données après 2547ms
-2026-11-30 07:23:39 timeout waiting for response from db-primary
-2026-11-30 07:23:59 timeout during handshake with db-primary
-2026-11-30 07:24:09 Failed password for webmaster from 192.168.1.160
-2026-11-30 07:24:22 Failed password for root from 192.168.1.59
-2026-11-30 07:24:33 INFO Connexion réussie pour user backup
-2026-11-30 07:24:45 timeout during handshake with storage-02
-2026-11-30 07:24:52 INFO Requête traitée en 674ms
-2026-11-30 07:25:00 timeout waiting for response from db-primary
-2026-11-30 07:25:05 INFO Connexion réussie pour user admin
-2026-11-30 07:25:23 WARN Certificat expire dans 20 jours
-2026-11-30 07:25:38 WARN Utilisation mémoire à 77%
-2026-11-30 07:25:53 WARN Utilisation mémoire à 66%
-2026-11-30 07:26:03 INFO Connexion réussie pour user backup
-2026-11-30 07:26:20 WARN Certificat expire dans 12 jours
-2026-11-30 07:26:33 INFO Service cron démarré
-2026-11-30 07:26:38 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:26:58 ERROR Timeout de la base de données après 911ms
-2026-11-30 07:27:11 Failed password for root from 10.0.0.177
-2026-11-30 07:27:27 INFO Fichier auth.log sauvegardé
-2026-11-30 07:27:40 INFO Fichier error.log sauvegardé
-2026-11-30 07:27:56 WARN Certificat expire dans 15 jours
-2026-11-30 07:28:03 INFO Connexion réussie pour user webmaster
-2026-11-30 07:28:23 timeout during handshake with cache-01
-2026-11-30 07:28:39 INFO Requête traitée en 4541ms
-2026-11-30 07:28:50 ERROR Timeout de la base de données après 2462ms
-2026-11-30 07:29:03 WARN Certificat expire dans 2 jours
-2026-11-30 07:29:13 INFO Requête traitée en 3942ms
-2026-11-30 07:29:18 INFO Requête traitée en 3120ms
-2026-11-30 07:29:35 INFO Fichier syslog sauvegardé
-2026-11-30 07:29:44 INFO Service ssh démarré
-2026-11-30 07:29:50 INFO Service redis démarré
-2026-11-30 07:29:59 INFO Requête traitée en 4962ms
-2026-11-30 07:30:11 WARN Certificat expire dans 23 jours
-2026-11-30 07:30:17 INFO Fichier auth.log sauvegardé
-2026-11-30 07:30:32 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 07:30:44 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:31:02 WARN Utilisation mémoire à 83%
-2026-11-30 07:31:22 INFO Connexion réussie pour user bob
-2026-11-30 07:31:35 INFO Requête traitée en 3176ms
-2026-11-30 07:31:49 INFO Requête traitée en 4948ms
-2026-11-30 07:32:04 WARN Utilisation mémoire à 74%
-2026-11-30 07:32:23 Failed password for backup from 192.168.1.172
-2026-11-30 07:32:43 INFO Service redis démarré
-2026-11-30 07:32:53 INFO Connexion réussie pour user root
-2026-11-30 07:33:08 INFO Service nginx démarré
-2026-11-30 07:33:21 INFO Requête traitée en 4885ms
-2026-11-30 07:33:40 WARN Utilisation mémoire à 70%
-2026-11-30 07:33:59 Failed password for webmaster from 192.168.1.159
-2026-11-30 07:34:16 INFO Fichier syslog sauvegardé
-2026-11-30 07:34:21 INFO Fichier access.log sauvegardé
-2026-11-30 07:34:34 INFO Requête traitée en 369ms
-2026-11-30 07:34:45 WARN Utilisation mémoire à 89%
-2026-11-30 07:34:54 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:35:11 INFO Connexion réussie pour user admin
-2026-11-30 07:35:21 timeout waiting for response from api-gateway
-2026-11-30 07:35:34 WARN Utilisation mémoire à 70%
-2026-11-30 07:35:51 INFO Service ssh démarré
-2026-11-30 07:36:06 INFO Connexion réussie pour user alice
-2026-11-30 07:36:13 ERROR Timeout de la base de données après 271ms
-2026-11-30 07:36:25 timeout during handshake with cache-01
-2026-11-30 07:36:41 WARN Certificat expire dans 30 jours
-2026-11-30 07:36:59 timeout waiting for response from db-primary
-2026-11-30 07:37:09 INFO Service cron démarré
-2026-11-30 07:37:16 ERROR Connexion refusée pour user backup
-2026-11-30 07:37:35 INFO Requête traitée en 2012ms
-2026-11-30 07:37:55 ERROR Fichier introuvable : /var/log/syslog
-2026-11-30 07:38:03 ERROR Fichier introuvable : /var/log/syslog
-2026-11-30 07:38:23 WARN Certificat expire dans 22 jours
-2026-11-30 07:38:42 timeout during handshake with storage-02
-2026-11-30 07:38:54 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:39:13 INFO Fichier access.log sauvegardé
-2026-11-30 07:39:33 ERROR Timeout de la base de données après 1405ms
-2026-11-30 07:39:39 timeout during handshake with db-replica
-2026-11-30 07:39:51 timeout waiting for response from api-gateway
-2026-11-30 07:40:02 INFO Requête traitée en 1594ms
-2026-11-30 07:40:07 timeout during handshake with db-primary
-2026-11-30 07:40:22 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:40:27 INFO Service cron démarré
-2026-11-30 07:40:46 INFO Connexion réussie pour user admin
-2026-11-30 07:41:02 INFO Service cron démarré
-2026-11-30 07:41:16 INFO Requête traitée en 4623ms
-2026-11-30 07:41:36 timeout waiting for response from cache-01
-2026-11-30 07:41:45 INFO Connexion réussie pour user alice
-2026-11-30 07:41:56 timeout waiting for response from db-primary
-2026-11-30 07:42:06 WARN Certificat expire dans 10 jours
-2026-11-30 07:42:13 INFO Connexion réussie pour user backup
-2026-11-30 07:42:18 INFO Fichier auth.log sauvegardé
-2026-11-30 07:42:33 timeout waiting for response from storage-02
-2026-11-30 07:42:50 ERROR Timeout de la base de données après 2140ms
-2026-11-30 07:43:03 ERROR Connexion refusée pour user root
-2026-11-30 07:43:19 timeout during handshake with db-replica
-2026-11-30 07:43:38 INFO Fichier syslog sauvegardé
-2026-11-30 07:43:45 timeout during handshake with db-primary
-2026-11-30 07:44:03 Failed password for admin from 192.168.1.105
-2026-11-30 07:44:22 ERROR Connexion refusée pour user admin
-2026-11-30 07:44:29 INFO Requête traitée en 4864ms
-2026-11-30 07:44:38 INFO Fichier access.log sauvegardé
-2026-11-30 07:44:56 INFO Requête traitée en 2552ms
-2026-11-30 07:45:03 WARN Certificat expire dans 3 jours
-2026-11-30 07:45:08 INFO Fichier access.log sauvegardé
-2026-11-30 07:45:28 timeout waiting for response from db-replica
-2026-11-30 07:45:44 WARN Certificat expire dans 14 jours
-2026-11-30 07:45:49 INFO Requête traitée en 2418ms
-2026-11-30 07:46:06 timeout during handshake with api-gateway
-2026-11-30 07:46:19 WARN Utilisation mémoire à 74%
-2026-11-30 07:46:25 INFO Requête traitée en 4337ms
-2026-11-30 07:46:41 ERROR Connexion refusée pour user webmaster
-2026-11-30 07:46:55 ERROR Connexion refusée pour user webmaster
-2026-11-30 07:47:15 timeout waiting for response from api-gateway
-2026-11-30 07:47:22 INFO Fichier syslog sauvegardé
-2026-11-30 07:47:32 Failed password for root from 10.0.0.212
-2026-11-30 07:47:52 Failed password for root from 10.0.0.51
-2026-11-30 07:48:04 WARN Utilisation mémoire à 78%
-2026-11-30 07:48:23 INFO Connexion réussie pour user backup
-2026-11-30 07:48:31 ERROR Timeout de la base de données après 4811ms
-2026-11-30 07:48:49 WARN Certificat expire dans 9 jours
-2026-11-30 07:48:54 timeout during handshake with storage-02
-2026-11-30 07:49:14 ERROR Connexion refusée pour user root
-2026-11-30 07:49:28 timeout waiting for response from api-gateway
-2026-11-30 07:49:46 INFO Connexion réussie pour user webmaster
-2026-11-30 07:49:56 timeout during handshake with db-primary
-2026-11-30 07:50:14 ERROR Connexion refusée pour user bob
-2026-11-30 07:50:31 INFO Service postgresql démarré
-2026-11-30 07:50:42 WARN Certificat expire dans 29 jours
-2026-11-30 07:50:58 Failed password for root from 10.0.0.107
-2026-11-30 07:51:05 INFO Requête traitée en 3392ms
-2026-11-30 07:51:13 INFO Fichier access.log sauvegardé
-2026-11-30 07:51:30 WARN Certificat expire dans 24 jours
-2026-11-30 07:51:47 INFO Service ssh démarré
-2026-11-30 07:51:54 timeout during handshake with api-gateway
-2026-11-30 07:52:06 Failed password for webmaster from 192.168.1.127
-2026-11-30 07:52:14 INFO Fichier error.log sauvegardé
-2026-11-30 07:52:29 INFO Service cron démarré
-2026-11-30 07:52:38 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 07:52:43 INFO Connexion réussie pour user webmaster
-2026-11-30 07:52:50 INFO Requête traitée en 4515ms
-2026-11-30 07:53:05 INFO Connexion réussie pour user bob
-2026-11-30 07:53:16 INFO Connexion réussie pour user alice
-2026-11-30 07:53:30 INFO Connexion réussie pour user bob
-2026-11-30 07:53:48 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 07:54:02 INFO Fichier access.log sauvegardé
-2026-11-30 07:54:19 INFO Requête traitée en 2347ms
-2026-11-30 07:54:27 INFO Fichier auth.log sauvegardé
-2026-11-30 07:54:46 WARN Utilisation mémoire à 97%
-2026-11-30 07:54:54 ERROR Connexion refusée pour user backup
-2026-11-30 07:55:05 INFO Requête traitée en 251ms
-2026-11-30 07:55:12 INFO Service redis démarré
-2026-11-30 07:55:25 INFO Service ssh démarré
-2026-11-30 07:55:37 INFO Fichier access.log sauvegardé
-2026-11-30 07:55:48 INFO Fichier error.log sauvegardé
-2026-11-30 07:56:03 ERROR Timeout de la base de données après 269ms
-2026-11-30 07:56:17 timeout during handshake with db-primary
-2026-11-30 07:56:27 WARN Utilisation mémoire à 66%
-2026-11-30 07:56:32 INFO Fichier access.log sauvegardé
-2026-11-30 07:56:40 INFO Connexion réussie pour user webmaster
-2026-11-30 07:56:47 Failed password for root from 10.0.0.58
-2026-11-30 07:57:02 INFO Fichier syslog sauvegardé
-2026-11-30 07:57:15 INFO Requête traitée en 3325ms
-2026-11-30 07:57:31 INFO Connexion réussie pour user webmaster
-2026-11-30 07:57:40 INFO Fichier access.log sauvegardé
-2026-11-30 07:57:51 Failed password for alice from 192.168.1.176
-2026-11-30 07:58:11 ERROR Timeout de la base de données après 2882ms
-2026-11-30 07:58:17 INFO Service postgresql démarré
-2026-11-30 07:58:24 WARN Utilisation mémoire à 68%
-2026-11-30 07:58:44 INFO Fichier error.log sauvegardé
-2026-11-30 07:58:51 WARN Certificat expire dans 9 jours
-2026-11-30 07:59:11 INFO Service cron démarré
-2026-11-30 07:59:23 ERROR Fichier introuvable : /var/log/auth.log
-2026-11-30 07:59:34 ERROR Timeout de la base de données après 3536ms
-2026-11-30 07:59:39 INFO Connexion réussie pour user admin
-2026-11-30 07:59:57 INFO Connexion réussie pour user root
-2026-11-30 08:00:13 INFO Fichier syslog sauvegardé
-2026-11-30 08:00:20 INFO Service nginx démarré
-2026-11-30 08:00:28 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 08:00:40 INFO Connexion réussie pour user backup
-2026-11-30 08:00:58 ERROR Connexion refusée pour user bob
-2026-11-30 08:01:18 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 08:01:33 INFO Fichier auth.log sauvegardé
-2026-11-30 08:01:52 INFO Service redis démarré
-2026-11-30 08:02:04 timeout waiting for response from db-primary
-2026-11-30 08:02:15 INFO Fichier error.log sauvegardé
-2026-11-30 08:02:24 WARN Certificat expire dans 16 jours
-2026-11-30 08:02:29 ERROR Fichier introuvable : /var/log/auth.log
-2026-11-30 08:02:49 INFO Connexion réussie pour user backup
-2026-11-30 08:03:04 ERROR Fichier introuvable : /var/log/auth.log
-2026-11-30 08:03:19 INFO Service cron démarré
-2026-11-30 08:03:26 INFO Connexion réussie pour user bob
-2026-11-30 08:03:38 INFO Fichier auth.log sauvegardé
-2026-11-30 08:03:57 INFO Requête traitée en 2933ms
-2026-11-30 08:04:05 ERROR Fichier introuvable : /var/log/syslog
-2026-11-30 08:04:13 Failed password for root from 192.168.1.112
-2026-11-30 08:04:33 ERROR Connexion refusée pour user backup
-2026-11-30 08:04:50 INFO Connexion réussie pour user backup
-2026-11-30 08:05:06 ERROR Connexion refusée pour user alice
-2026-11-30 08:05:18 WARN Certificat expire dans 15 jours
-2026-11-30 08:05:37 INFO Service postgresql démarré
-2026-11-30 08:05:54 ERROR Connexion refusée pour user webmaster
-2026-11-30 08:06:14 WARN Certificat expire dans 9 jours
-2026-11-30 08:06:26 INFO Service postgresql démarré
-2026-11-30 08:06:45 INFO Requête traitée en 1030ms
-2026-11-30 08:07:03 INFO Connexion réussie pour user backup
-2026-11-30 08:07:09 INFO Service ssh démarré
-2026-11-30 08:07:26 ERROR Fichier introuvable : /var/log/backup.tar.gz
-2026-11-30 08:07:45 INFO Fichier error.log sauvegardé
-2026-11-30 08:07:57 INFO Connexion réussie pour user admin
-2026-11-30 08:08:13 Failed password for admin from 192.168.1.226
-2026-11-30 08:08:24 WARN Utilisation mémoire à 79%
-2026-11-30 08:08:34 WARN Utilisation mémoire à 92%
-2026-11-30 08:08:42 Failed password for root from 10.0.0.128
-2026-11-30 08:08:51 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 08:09:04 INFO Service cron démarré
-2026-11-30 08:09:13 INFO Requête traitée en 2177ms
-2026-11-30 08:09:30 Failed password for root from 10.0.0.33
-2026-11-30 08:09:49 WARN Utilisation mémoire à 74%
-2026-11-30 08:09:54 Failed password for root from 10.0.0.113
-2026-11-30 08:10:06 timeout during handshake with db-replica
-2026-11-30 08:10:11 INFO Service postgresql démarré
-2026-11-30 08:10:23 INFO Service redis démarré
-2026-11-30 08:10:28 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 08:10:36 WARN Certificat expire dans 30 jours
-2026-11-30 08:10:50 WARN Certificat expire dans 3 jours
-2026-11-30 08:10:59 WARN Certificat expire dans 1 jours
-2026-11-30 08:11:10 INFO Fichier error.log sauvegardé
-2026-11-30 08:11:18 INFO Connexion réussie pour user bob
-2026-11-30 08:11:25 INFO Service redis démarré
-2026-11-30 08:11:38 ERROR Timeout de la base de données après 2460ms
-2026-11-30 08:11:57 INFO Service postgresql démarré
-2026-11-30 08:12:15 WARN Certificat expire dans 6 jours
-2026-11-30 08:12:21 INFO Connexion réussie pour user alice
-2026-11-30 08:12:31 timeout during handshake with db-replica
-2026-11-30 08:12:37 WARN Certificat expire dans 8 jours
-2026-11-30 08:12:52 WARN Utilisation mémoire à 93%
-2026-11-30 08:12:57 INFO Connexion réussie pour user webmaster
-2026-11-30 08:13:09 ERROR Timeout de la base de données après 1106ms
-2026-11-30 08:13:17 Failed password for root from 10.0.0.145
-2026-11-30 08:13:32 WARN Utilisation mémoire à 92%
-2026-11-30 08:13:47 INFO Requête traitée en 2751ms
-2026-11-30 08:14:04 INFO Connexion réussie pour user webmaster
-2026-11-30 08:14:22 ERROR Connexion refusée pour user backup
-2026-11-30 08:14:34 WARN Certificat expire dans 7 jours
-2026-11-30 08:14:52 timeout waiting for response from db-replica
-2026-11-30 08:14:57 WARN Certificat expire dans 1 jours
-2026-11-30 08:15:10 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 08:15:15 INFO Fichier syslog sauvegardé
-2026-11-30 08:15:32 INFO Service postgresql démarré
-2026-11-30 08:15:38 WARN Utilisation mémoire à 62%
-2026-11-30 08:15:46 WARN Certificat expire dans 8 jours
-2026-11-30 08:16:04 WARN Utilisation mémoire à 84%
-2026-11-30 08:16:13 WARN Certificat expire dans 24 jours
-2026-11-30 08:16:25 INFO Service nginx démarré
-2026-11-30 08:16:30 INFO Connexion réussie pour user alice
-2026-11-30 08:16:48 INFO Requête traitée en 166ms
-2026-11-30 08:16:59 WARN Utilisation mémoire à 89%
-2026-11-30 08:17:10 Failed password for bob from 192.168.1.216
-2026-11-30 08:17:27 WARN Utilisation mémoire à 73%
-2026-11-30 08:17:34 INFO Fichier access.log sauvegardé
-2026-11-30 08:17:54 ERROR Timeout de la base de données après 2299ms
-2026-11-30 08:18:08 WARN Utilisation mémoire à 93%
-2026-11-30 08:18:20 WARN Certificat expire dans 30 jours
-2026-11-30 08:18:26 INFO Connexion réussie pour user admin
-2026-11-30 08:18:35 Failed password for alice from 192.168.1.115
-2026-11-30 08:18:53 INFO Connexion réussie pour user backup
-2026-11-30 08:19:02 INFO Fichier auth.log sauvegardé
-2026-11-30 08:19:07 WARN Certificat expire dans 1 jours
-2026-11-30 08:19:13 INFO Service cron démarré
-2026-11-30 08:19:25 ERROR Timeout de la base de données après 4527ms
-2026-11-30 08:19:40 WARN Utilisation mémoire à 92%
-2026-11-30 08:19:55 INFO Connexion réussie pour user root
-2026-11-30 08:20:13 ERROR Connexion refusée pour user backup
-2026-11-30 08:20:26 WARN Utilisation mémoire à 94%
-2026-11-30 08:20:39 WARN Certificat expire dans 24 jours
-2026-11-30 08:20:48 timeout during handshake with api-gateway
-2026-11-30 08:21:00 WARN Utilisation mémoire à 60%
-2026-11-30 08:21:15 ERROR Connexion refusée pour user webmaster
-2026-11-30 08:21:24 INFO Fichier error.log sauvegardé
-2026-11-30 08:21:31 WARN Utilisation mémoire à 62%
-2026-11-30 08:21:42 ERROR Connexion refusée pour user bob
-2026-11-30 08:21:48 WARN Certificat expire dans 2 jours
-2026-11-30 08:22:08 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 08:22:18 WARN Utilisation mémoire à 61%
-2026-11-30 08:22:37 Failed password for root from 10.0.0.243
-2026-11-30 08:22:52 WARN Utilisation mémoire à 64%
-2026-11-30 08:23:12 WARN Certificat expire dans 22 jours
-2026-11-30 08:23:17 INFO Service cron démarré
-2026-11-30 08:23:32 timeout during handshake with cache-01
-2026-11-30 08:23:39 WARN Utilisation mémoire à 76%
-2026-11-30 08:23:50 ERROR Fichier introuvable : /var/log/backup.tar.gz
-2026-11-30 08:24:01 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 08:24:19 INFO Service ssh démarré
-2026-11-30 08:24:38 INFO Connexion réussie pour user root
-2026-11-30 08:24:46 timeout waiting for response from db-replica
-2026-11-30 08:24:54 INFO Service ssh démarré
-2026-11-30 08:25:12 INFO Service ssh démarré
-2026-11-30 08:25:23 timeout waiting for response from cache-01
-2026-11-30 08:25:37 WARN Certificat expire dans 17 jours
-2026-11-30 08:25:45 ERROR Timeout de la base de données après 1878ms
-2026-11-30 08:25:56 WARN Certificat expire dans 27 jours
-2026-11-30 08:26:07 WARN Utilisation mémoire à 65%
-2026-11-30 08:26:17 WARN Utilisation mémoire à 66%
-2026-11-30 08:26:27 INFO Connexion réussie pour user root
-2026-11-30 08:26:46 INFO Requête traitée en 685ms
-2026-11-30 08:27:01 ERROR Connexion refusée pour user root
-2026-11-30 08:27:08 INFO Requête traitée en 726ms
-2026-11-30 08:27:24 Failed password for admin from 192.168.1.48
-2026-11-30 08:27:44 ERROR Timeout de la base de données après 1719ms
-2026-11-30 08:28:03 Failed password for root from 10.0.0.191
-2026-11-30 08:28:17 ERROR Fichier introuvable : /var/log/syslog
-2026-11-30 08:28:25 INFO Connexion réussie pour user webmaster
-2026-11-30 08:28:30 Failed password for root from 10.0.0.101
-2026-11-30 08:28:48 timeout during handshake with storage-02
-2026-11-30 08:29:08 INFO Fichier error.log sauvegardé
-2026-11-30 08:29:26 Failed password for root from 10.0.0.136
-2026-11-30 08:29:31 INFO Connexion réussie pour user backup
-2026-11-30 08:29:47 Failed password for root from 10.0.0.76
-2026-11-30 08:30:05 INFO Service postgresql démarré
-2026-11-30 08:30:16 WARN Utilisation mémoire à 68%
-2026-11-30 08:30:21 WARN Utilisation mémoire à 94%
-2026-11-30 08:30:34 INFO Requête traitée en 2118ms
-2026-11-30 08:30:48 timeout during handshake with db-primary
-2026-11-30 08:30:58 INFO Requête traitée en 1265ms
-2026-11-30 08:31:17 INFO Requête traitée en 3687ms
-2026-11-30 08:31:25 INFO Requête traitée en 555ms
-2026-11-30 08:31:32 WARN Certificat expire dans 7 jours
-2026-11-30 08:31:42 timeout during handshake with db-replica
-2026-11-30 08:31:56 WARN Utilisation mémoire à 64%
-2026-11-30 08:32:08 INFO Service ssh démarré
-2026-11-30 08:32:13 WARN Certificat expire dans 16 jours
-2026-11-30 08:32:32 INFO Fichier error.log sauvegardé
-2026-11-30 08:32:37 INFO Connexion réussie pour user backup
-2026-11-30 08:32:42 timeout waiting for response from storage-02
-2026-11-30 08:32:47 WARN Certificat expire dans 20 jours
-2026-11-30 08:33:05 INFO Fichier syslog sauvegardé
-2026-11-30 08:33:11 ERROR Timeout de la base de données après 2814ms
-2026-11-30 08:33:20 INFO Service ssh démarré
-2026-11-30 08:33:39 INFO Requête traitée en 1714ms
-2026-11-30 08:33:54 WARN Utilisation mémoire à 88%
-2026-11-30 08:34:06 INFO Fichier error.log sauvegardé
-2026-11-30 08:34:23 timeout waiting for response from api-gateway
-2026-11-30 08:34:37 INFO Fichier access.log sauvegardé
-2026-11-30 08:34:54 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 08:35:05 WARN Certificat expire dans 12 jours
-2026-11-30 08:35:21 WARN Utilisation mémoire à 66%
-2026-11-30 08:35:31 WARN Utilisation mémoire à 75%
-2026-11-30 08:35:36 INFO Service redis démarré
-2026-11-30 08:35:44 Failed password for webmaster from 192.168.1.42
-2026-11-30 08:36:01 INFO Service redis démarré
-2026-11-30 08:36:08 ERROR Timeout de la base de données après 710ms
-2026-11-30 08:36:20 INFO Service redis démarré
-2026-11-30 08:36:31 INFO Service cron démarré
-2026-11-30 08:36:43 INFO Fichier auth.log sauvegardé
-2026-11-30 08:36:56 INFO Fichier auth.log sauvegardé
-2026-11-30 08:37:14 INFO Fichier syslog sauvegardé
-2026-11-30 08:37:21 INFO Service cron démarré
-2026-11-30 08:37:41 ERROR Connexion refusée pour user root
-2026-11-30 08:37:48 INFO Connexion réussie pour user backup
-2026-11-30 08:37:53 INFO Connexion réussie pour user alice
-2026-11-30 08:38:03 INFO Requête traitée en 1614ms
-2026-11-30 08:38:14 INFO Connexion réussie pour user alice
-2026-11-30 08:38:33 INFO Requête traitée en 3393ms
-2026-11-30 08:38:50 INFO Connexion réussie pour user backup
-2026-11-30 08:39:07 WARN Certificat expire dans 26 jours
-2026-11-30 08:39:12 INFO Connexion réussie pour user root
-2026-11-30 08:39:23 INFO Fichier auth.log sauvegardé
-2026-11-30 08:39:35 INFO Service ssh démarré
-2026-11-30 08:39:47 ERROR Timeout de la base de données après 3399ms
-2026-11-30 08:40:01 WARN Utilisation mémoire à 69%
-2026-11-30 08:40:21 ERROR Timeout de la base de données après 3631ms
-2026-11-30 08:40:33 ERROR Fichier introuvable : /var/log/access.log
-2026-11-30 08:40:39 INFO Requête traitée en 3208ms
-2026-11-30 08:40:46 WARN Certificat expire dans 1 jours
-2026-11-30 08:40:59 ERROR Timeout de la base de données après 4415ms
-2026-11-30 08:41:14 INFO Fichier error.log sauvegardé
-2026-11-30 08:41:25 INFO Service ssh démarré
-2026-11-30 08:41:39 INFO Service nginx démarré
-2026-11-30 08:41:46 ERROR Timeout de la base de données après 2596ms
-2026-11-30 08:41:57 INFO Requête traitée en 1676ms
-2026-11-30 08:42:11 INFO Requête traitée en 3212ms
-2026-11-30 08:42:31 timeout during handshake with cache-01
-2026-11-30 08:42:43 INFO Fichier backup.tar.gz sauvegardé
-2026-11-30 08:42:58 WARN Utilisation mémoire à 94%
-2026-11-30 08:43:13 timeout waiting for response from db-replica
-2026-11-30 08:43:21 timeout during handshake with db-replica
-2026-11-30 08:43:26 INFO Service redis démarré
-2026-11-30 08:43:35 INFO Connexion réussie pour user bob
-2026-11-30 08:43:43 WARN Utilisation mémoire à 98%
-2026-11-30 08:43:55 INFO Service redis démarré
-2026-11-30 08:44:09 WARN Certificat expire dans 29 jours
-2026-11-30 08:44:14 WARN Certificat expire dans 5 jours
-2026-11-30 08:44:34 INFO Requête traitée en 4893ms
-2026-11-30 08:44:48 ERROR Fichier introuvable : /var/log/error.log
-2026-11-30 08:45:03 timeout during handshake with api-gateway
-2026-11-30 08:45:12 WARN Certificat expire dans 30 jours
-2026-11-30 08:45:32 INFO Requête traitée en 3495ms
-2026-11-30 08:45:40 INFO Requête traitée en 4025ms
-2026-11-30 08:45:54 INFO Connexion réussie pour user backup
-2026-11-30 08:46:02 Failed password for webmaster from 192.168.1.63
-2026-11-30 08:46:20 Failed password for admin from 192.168.1.18
-2026-11-30 08:46:32 ERROR Fichier introuvable : /var/log/auth.log
-2026-11-30 08:46:44 INFO Service nginx démarré
-2026-11-30 08:47:04 WARN Utilisation mémoire à 70%
-2026-11-30 08:47:24 INFO Service redis démarré
-2026-11-30 08:47:30 Failed password for root from 10.0.0.194
-2026-11-30 08:47:36 INFO Service redis démarré
-2026-11-30 08:47:53 INFO Requête traitée en 2549ms
-2026-11-30 08:48:05 WARN Utilisation mémoire à 76%
+2026-12-02 13:29:37 WARN Utilisation mémoire à 73%
+2026-12-02 13:29:57 INFO Connexion réussie pour user root
+2026-12-02 13:30:16 timeout waiting for response from db-primary
+2026-12-02 13:30:24 Failed password for admin from 192.168.1.22
+2026-12-02 13:30:41 INFO Service postgresql démarré
+2026-12-02 13:30:49 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 13:30:54 INFO Connexion réussie pour user root
+2026-12-02 13:31:12 WARN Utilisation mémoire à 61%
+2026-12-02 13:31:26 WARN Utilisation mémoire à 90%
+2026-12-02 13:31:44 INFO Fichier access.log sauvegardé
+2026-12-02 13:31:55 INFO Connexion réussie pour user backup
+2026-12-02 13:32:07 WARN Utilisation mémoire à 66%
+2026-12-02 13:32:27 INFO Connexion réussie pour user webmaster
+2026-12-02 13:32:36 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 13:32:48 INFO Requête traitée en 2730ms
+2026-12-02 13:33:01 WARN Certificat expire dans 21 jours
+2026-12-02 13:33:19 INFO Requête traitée en 1936ms
+2026-12-02 13:33:24 INFO Requête traitée en 4282ms
+2026-12-02 13:33:32 Failed password for root from 10.0.0.56
+2026-12-02 13:33:37 ERROR Connexion refusée pour user bob
+2026-12-02 13:33:42 WARN Certificat expire dans 28 jours
+2026-12-02 13:33:50 INFO Connexion réussie pour user bob
+2026-12-02 13:34:02 Failed password for root from 10.0.0.76
+2026-12-02 13:34:10 Failed password for webmaster from 192.168.1.247
+2026-12-02 13:34:16 INFO Requête traitée en 4869ms
+2026-12-02 13:34:33 INFO Connexion réussie pour user admin
+2026-12-02 13:34:39 INFO Service cron démarré
+2026-12-02 13:34:57 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 13:35:17 WARN Utilisation mémoire à 61%
+2026-12-02 13:35:27 INFO Requête traitée en 3237ms
+2026-12-02 13:35:41 INFO Requête traitée en 2114ms
+2026-12-02 13:35:51 INFO Service postgresql démarré
+2026-12-02 13:36:06 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 13:36:13 INFO Service ssh démarré
+2026-12-02 13:36:32 INFO Fichier auth.log sauvegardé
+2026-12-02 13:36:41 Failed password for root from 10.0.0.212
+2026-12-02 13:36:46 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 13:37:01 INFO Service ssh démarré
+2026-12-02 13:37:07 ERROR Timeout de la base de données après 4846ms
+2026-12-02 13:37:16 WARN Certificat expire dans 4 jours
+2026-12-02 13:37:32 INFO Fichier syslog sauvegardé
+2026-12-02 13:37:49 Failed password for root from 10.0.0.120
+2026-12-02 13:37:56 INFO Service redis démarré
+2026-12-02 13:38:08 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 13:38:19 WARN Certificat expire dans 27 jours
+2026-12-02 13:38:27 timeout during handshake with db-primary
+2026-12-02 13:38:42 INFO Requête traitée en 2700ms
+2026-12-02 13:38:50 INFO Requête traitée en 4187ms
+2026-12-02 13:39:01 INFO Requête traitée en 4381ms
+2026-12-02 13:39:19 INFO Fichier syslog sauvegardé
+2026-12-02 13:39:29 Failed password for webmaster from 192.168.1.17
+2026-12-02 13:39:36 INFO Service redis démarré
+2026-12-02 13:39:42 timeout during handshake with api-gateway
+2026-12-02 13:39:51 WARN Utilisation mémoire à 62%
+2026-12-02 13:40:07 INFO Service postgresql démarré
+2026-12-02 13:40:16 INFO Requête traitée en 3916ms
+2026-12-02 13:40:23 INFO Requête traitée en 2991ms
+2026-12-02 13:40:33 WARN Utilisation mémoire à 70%
+2026-12-02 13:40:53 INFO Connexion réussie pour user webmaster
+2026-12-02 13:41:04 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 13:41:17 WARN Utilisation mémoire à 99%
+2026-12-02 13:41:32 INFO Requête traitée en 1024ms
+2026-12-02 13:41:41 WARN Certificat expire dans 4 jours
+2026-12-02 13:41:57 INFO Service ssh démarré
+2026-12-02 13:42:11 timeout during handshake with api-gateway
+2026-12-02 13:42:19 WARN Certificat expire dans 19 jours
+2026-12-02 13:42:27 ERROR Timeout de la base de données après 1129ms
+2026-12-02 13:42:47 INFO Service ssh démarré
+2026-12-02 13:43:00 WARN Certificat expire dans 6 jours
+2026-12-02 13:43:17 INFO Requête traitée en 2544ms
+2026-12-02 13:43:36 INFO Connexion réussie pour user root
+2026-12-02 13:43:48 INFO Requête traitée en 3014ms
+2026-12-02 13:44:07 INFO Connexion réussie pour user alice
+2026-12-02 13:44:19 INFO Requête traitée en 132ms
+2026-12-02 13:44:24 Failed password for root from 10.0.0.186
+2026-12-02 13:44:38 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 13:44:46 WARN Utilisation mémoire à 73%
+2026-12-02 13:44:54 INFO Requête traitée en 4756ms
+2026-12-02 13:45:08 ERROR Timeout de la base de données après 981ms
+2026-12-02 13:45:21 timeout during handshake with db-primary
+2026-12-02 13:45:33 WARN Utilisation mémoire à 67%
+2026-12-02 13:45:44 INFO Requête traitée en 2001ms
+2026-12-02 13:46:02 Failed password for root from 192.168.1.5
+2026-12-02 13:46:13 INFO Fichier syslog sauvegardé
+2026-12-02 13:46:19 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 13:46:28 WARN Utilisation mémoire à 60%
+2026-12-02 13:46:35 WARN Certificat expire dans 2 jours
+2026-12-02 13:46:41 INFO Service redis démarré
+2026-12-02 13:46:48 INFO Connexion réussie pour user backup
+2026-12-02 13:46:55 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 13:47:04 INFO Fichier syslog sauvegardé
+2026-12-02 13:47:20 ERROR Timeout de la base de données après 3173ms
+2026-12-02 13:47:31 INFO Connexion réussie pour user backup
+2026-12-02 13:47:48 ERROR Timeout de la base de données après 2912ms
+2026-12-02 13:48:02 INFO Requête traitée en 1758ms
+2026-12-02 13:48:20 ERROR Timeout de la base de données après 1226ms
+2026-12-02 13:48:28 WARN Certificat expire dans 19 jours
+2026-12-02 13:48:37 timeout waiting for response from db-primary
+2026-12-02 13:48:48 INFO Service nginx démarré
+2026-12-02 13:49:03 ERROR Timeout de la base de données après 4738ms
+2026-12-02 13:49:19 Failed password for root from 10.0.0.41
+2026-12-02 13:49:32 timeout waiting for response from cache-01
+2026-12-02 13:49:42 INFO Requête traitée en 2649ms
+2026-12-02 13:50:00 ERROR Timeout de la base de données après 876ms
+2026-12-02 13:50:13 INFO Requête traitée en 2644ms
+2026-12-02 13:50:18 Failed password for root from 10.0.0.24
+2026-12-02 13:50:37 WARN Utilisation mémoire à 66%
+2026-12-02 13:50:54 INFO Connexion réussie pour user bob
+2026-12-02 13:51:08 WARN Utilisation mémoire à 65%
+2026-12-02 13:51:17 Failed password for root from 10.0.0.26
+2026-12-02 13:51:28 WARN Utilisation mémoire à 67%
+2026-12-02 13:51:47 WARN Utilisation mémoire à 76%
+2026-12-02 13:52:07 ERROR Fichier introuvable : /var/log/error.log
+2026-12-02 13:52:16 Failed password for backup from 192.168.1.121
+2026-12-02 13:52:34 INFO Requête traitée en 4550ms
+2026-12-02 13:52:47 WARN Utilisation mémoire à 94%
+2026-12-02 13:53:04 timeout during handshake with db-primary
+2026-12-02 13:53:20 INFO Requête traitée en 4095ms
+2026-12-02 13:53:40 WARN Utilisation mémoire à 67%
+2026-12-02 13:53:48 timeout during handshake with db-primary
+2026-12-02 13:54:00 ERROR Timeout de la base de données après 1920ms
+2026-12-02 13:54:18 WARN Utilisation mémoire à 77%
+2026-12-02 13:54:31 INFO Service nginx démarré
+2026-12-02 13:54:51 Failed password for bob from 192.168.1.67
+2026-12-02 13:55:09 ERROR Connexion refusée pour user alice
+2026-12-02 13:55:15 INFO Requête traitée en 1964ms
+2026-12-02 13:55:28 INFO Fichier access.log sauvegardé
+2026-12-02 13:55:42 Failed password for root from 10.0.0.146
+2026-12-02 13:55:55 WARN Utilisation mémoire à 85%
+2026-12-02 13:56:00 WARN Utilisation mémoire à 73%
+2026-12-02 13:56:13 Failed password for webmaster from 192.168.1.198
+2026-12-02 13:56:28 INFO Requête traitée en 943ms
+2026-12-02 13:56:38 WARN Certificat expire dans 12 jours
+2026-12-02 13:56:54 WARN Utilisation mémoire à 61%
+2026-12-02 13:57:14 INFO Service ssh démarré
+2026-12-02 13:57:29 ERROR Connexion refusée pour user admin
+2026-12-02 13:57:34 INFO Requête traitée en 2924ms
+2026-12-02 13:57:40 timeout waiting for response from db-primary
+2026-12-02 13:57:48 timeout waiting for response from db-primary
+2026-12-02 13:57:53 INFO Service cron démarré
+2026-12-02 13:57:59 WARN Utilisation mémoire à 64%
+2026-12-02 13:58:16 INFO Connexion réussie pour user alice
+2026-12-02 13:58:27 timeout waiting for response from api-gateway
+2026-12-02 13:58:35 INFO Fichier auth.log sauvegardé
+2026-12-02 13:58:53 INFO Service nginx démarré
+2026-12-02 13:59:02 WARN Utilisation mémoire à 68%
+2026-12-02 13:59:16 timeout during handshake with db-primary
+2026-12-02 13:59:34 WARN Utilisation mémoire à 89%
+2026-12-02 13:59:49 WARN Utilisation mémoire à 66%
+2026-12-02 14:00:04 INFO Requête traitée en 319ms
+2026-12-02 14:00:22 INFO Requête traitée en 521ms
+2026-12-02 14:00:31 Failed password for root from 10.0.0.65
+2026-12-02 14:00:40 INFO Service ssh démarré
+2026-12-02 14:00:48 WARN Certificat expire dans 11 jours
+2026-12-02 14:01:05 INFO Service cron démarré
+2026-12-02 14:01:13 Failed password for root from 192.168.1.123
+2026-12-02 14:01:32 ERROR Connexion refusée pour user admin
+2026-12-02 14:01:39 Failed password for root from 192.168.1.208
+2026-12-02 14:01:56 INFO Fichier auth.log sauvegardé
+2026-12-02 14:02:07 ERROR Connexion refusée pour user bob
+2026-12-02 14:02:19 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:02:32 WARN Certificat expire dans 28 jours
+2026-12-02 14:02:43 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:02:53 ERROR Timeout de la base de données après 4008ms
+2026-12-02 14:02:58 INFO Fichier syslog sauvegardé
+2026-12-02 14:03:06 INFO Connexion réussie pour user backup
+2026-12-02 14:03:17 WARN Utilisation mémoire à 90%
+2026-12-02 14:03:32 WARN Utilisation mémoire à 86%
+2026-12-02 14:03:37 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 14:03:52 INFO Connexion réussie pour user root
+2026-12-02 14:04:03 Failed password for webmaster from 192.168.1.160
+2026-12-02 14:04:20 INFO Requête traitée en 1363ms
+2026-12-02 14:04:27 INFO Connexion réussie pour user webmaster
+2026-12-02 14:04:39 INFO Requête traitée en 847ms
+2026-12-02 14:04:53 WARN Utilisation mémoire à 76%
+2026-12-02 14:04:59 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:05:19 INFO Connexion réussie pour user bob
+2026-12-02 14:05:27 INFO Connexion réussie pour user webmaster
+2026-12-02 14:05:46 INFO Connexion réussie pour user webmaster
+2026-12-02 14:05:57 timeout during handshake with cache-01
+2026-12-02 14:06:02 Failed password for root from 10.0.0.117
+2026-12-02 14:06:22 INFO Requête traitée en 4005ms
+2026-12-02 14:06:31 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 14:06:49 WARN Utilisation mémoire à 60%
+2026-12-02 14:07:04 WARN Certificat expire dans 22 jours
+2026-12-02 14:07:11 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 14:07:25 Failed password for root from 10.0.0.213
+2026-12-02 14:07:40 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:07:55 INFO Connexion réussie pour user admin
+2026-12-02 14:08:10 INFO Requête traitée en 2526ms
+2026-12-02 14:08:16 ERROR Timeout de la base de données après 2832ms
+2026-12-02 14:08:22 INFO Requête traitée en 2736ms
+2026-12-02 14:08:28 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:08:43 INFO Fichier error.log sauvegardé
+2026-12-02 14:08:57 WARN Certificat expire dans 25 jours
+2026-12-02 14:09:04 INFO Connexion réussie pour user admin
+2026-12-02 14:09:17 WARN Certificat expire dans 25 jours
+2026-12-02 14:09:26 INFO Fichier access.log sauvegardé
+2026-12-02 14:09:31 WARN Utilisation mémoire à 64%
+2026-12-02 14:09:43 timeout waiting for response from api-gateway
+2026-12-02 14:10:01 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 14:10:16 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 14:10:24 timeout during handshake with cache-01
+2026-12-02 14:10:35 WARN Utilisation mémoire à 64%
+2026-12-02 14:10:46 INFO Connexion réussie pour user alice
+2026-12-02 14:10:56 timeout waiting for response from cache-01
+2026-12-02 14:11:11 WARN Utilisation mémoire à 89%
+2026-12-02 14:11:19 INFO Service postgresql démarré
+2026-12-02 14:11:31 WARN Utilisation mémoire à 90%
+2026-12-02 14:11:45 INFO Fichier auth.log sauvegardé
+2026-12-02 14:12:00 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 14:12:10 WARN Utilisation mémoire à 73%
+2026-12-02 14:12:28 Failed password for root from 10.0.0.163
+2026-12-02 14:12:38 ERROR Fichier introuvable : /var/log/error.log
+2026-12-02 14:12:48 timeout during handshake with db-primary
+2026-12-02 14:12:58 INFO Service nginx démarré
+2026-12-02 14:13:17 INFO Service ssh démarré
+2026-12-02 14:13:33 INFO Connexion réussie pour user bob
+2026-12-02 14:13:52 INFO Fichier access.log sauvegardé
+2026-12-02 14:14:08 timeout during handshake with db-primary
+2026-12-02 14:14:15 INFO Service cron démarré
+2026-12-02 14:14:32 WARN Utilisation mémoire à 89%
+2026-12-02 14:14:47 WARN Utilisation mémoire à 73%
+2026-12-02 14:14:58 Failed password for root from 192.168.1.179
+2026-12-02 14:15:03 Failed password for root from 10.0.0.14
+2026-12-02 14:15:20 timeout during handshake with cache-01
+2026-12-02 14:15:36 INFO Requête traitée en 221ms
+2026-12-02 14:15:55 ERROR Connexion refusée pour user bob
+2026-12-02 14:16:10 Failed password for root from 192.168.1.58
+2026-12-02 14:16:20 WARN Certificat expire dans 29 jours
+2026-12-02 14:16:32 INFO Connexion réussie pour user alice
+2026-12-02 14:16:48 WARN Utilisation mémoire à 69%
+2026-12-02 14:17:04 ERROR Connexion refusée pour user admin
+2026-12-02 14:17:12 INFO Service postgresql démarré
+2026-12-02 14:17:18 INFO Service redis démarré
+2026-12-02 14:17:34 INFO Fichier auth.log sauvegardé
+2026-12-02 14:17:50 WARN Certificat expire dans 6 jours
+2026-12-02 14:18:02 timeout waiting for response from db-replica
+2026-12-02 14:18:11 INFO Fichier access.log sauvegardé
+2026-12-02 14:18:25 INFO Fichier auth.log sauvegardé
+2026-12-02 14:18:40 INFO Service nginx démarré
+2026-12-02 14:18:55 INFO Connexion réussie pour user admin
+2026-12-02 14:19:14 WARN Utilisation mémoire à 90%
+2026-12-02 14:19:31 WARN Certificat expire dans 3 jours
+2026-12-02 14:19:49 WARN Utilisation mémoire à 67%
+2026-12-02 14:20:03 INFO Requête traitée en 2816ms
+2026-12-02 14:20:08 INFO Service redis démarré
+2026-12-02 14:20:26 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:20:34 timeout waiting for response from db-replica
+2026-12-02 14:20:46 INFO Service cron démarré
+2026-12-02 14:20:55 INFO Requête traitée en 1181ms
+2026-12-02 14:21:02 INFO Requête traitée en 1106ms
+2026-12-02 14:21:19 INFO Service postgresql démarré
+2026-12-02 14:21:35 WARN Utilisation mémoire à 63%
+2026-12-02 14:21:54 INFO Requête traitée en 590ms
+2026-12-02 14:22:08 timeout during handshake with db-primary
+2026-12-02 14:22:27 WARN Utilisation mémoire à 62%
+2026-12-02 14:22:46 INFO Fichier access.log sauvegardé
+2026-12-02 14:22:53 timeout during handshake with storage-02
+2026-12-02 14:23:08 WARN Certificat expire dans 22 jours
+2026-12-02 14:23:20 INFO Service postgresql démarré
+2026-12-02 14:23:33 INFO Fichier syslog sauvegardé
+2026-12-02 14:23:38 ERROR Timeout de la base de données après 677ms
+2026-12-02 14:23:56 INFO Requête traitée en 3827ms
+2026-12-02 14:24:05 INFO Fichier access.log sauvegardé
+2026-12-02 14:24:11 INFO Requête traitée en 4458ms
+2026-12-02 14:24:21 WARN Utilisation mémoire à 70%
+2026-12-02 14:24:41 INFO Service nginx démarré
+2026-12-02 14:24:57 INFO Connexion réussie pour user root
+2026-12-02 14:25:12 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 14:25:25 INFO Connexion réussie pour user bob
+2026-12-02 14:25:33 INFO Service postgresql démarré
+2026-12-02 14:25:46 INFO Requête traitée en 3320ms
+2026-12-02 14:25:57 Failed password for root from 10.0.0.38
+2026-12-02 14:26:11 ERROR Fichier introuvable : /var/log/error.log
+2026-12-02 14:26:21 INFO Requête traitée en 1486ms
+2026-12-02 14:26:41 INFO Fichier auth.log sauvegardé
+2026-12-02 14:26:48 WARN Certificat expire dans 1 jours
+2026-12-02 14:26:55 timeout during handshake with cache-01
+2026-12-02 14:27:03 INFO Requête traitée en 4573ms
+2026-12-02 14:27:12 INFO Connexion réussie pour user webmaster
+2026-12-02 14:27:32 WARN Certificat expire dans 22 jours
+2026-12-02 14:27:47 WARN Certificat expire dans 12 jours
+2026-12-02 14:28:06 WARN Utilisation mémoire à 81%
+2026-12-02 14:28:25 INFO Requête traitée en 2387ms
+2026-12-02 14:28:40 WARN Utilisation mémoire à 76%
+2026-12-02 14:28:47 WARN Certificat expire dans 11 jours
+2026-12-02 14:28:52 INFO Fichier auth.log sauvegardé
+2026-12-02 14:29:00 timeout during handshake with api-gateway
+2026-12-02 14:29:15 timeout during handshake with db-replica
+2026-12-02 14:29:31 WARN Utilisation mémoire à 84%
+2026-12-02 14:29:40 INFO Requête traitée en 4719ms
+2026-12-02 14:29:51 INFO Requête traitée en 4168ms
+2026-12-02 14:30:08 WARN Certificat expire dans 6 jours
+2026-12-02 14:30:22 INFO Service ssh démarré
+2026-12-02 14:30:40 timeout during handshake with storage-02
+2026-12-02 14:30:59 INFO Requête traitée en 3309ms
+2026-12-02 14:31:12 WARN Utilisation mémoire à 84%
+2026-12-02 14:31:31 ERROR Connexion refusée pour user webmaster
+2026-12-02 14:31:49 INFO Fichier error.log sauvegardé
+2026-12-02 14:31:58 INFO Service cron démarré
+2026-12-02 14:32:16 Failed password for webmaster from 192.168.1.61
+2026-12-02 14:32:29 INFO Connexion réussie pour user backup
+2026-12-02 14:32:36 INFO Connexion réussie pour user webmaster
+2026-12-02 14:32:49 INFO Fichier auth.log sauvegardé
+2026-12-02 14:32:57 INFO Requête traitée en 189ms
+2026-12-02 14:33:17 INFO Connexion réussie pour user backup
+2026-12-02 14:33:27 WARN Certificat expire dans 18 jours
+2026-12-02 14:33:32 INFO Requête traitée en 4164ms
+2026-12-02 14:33:47 timeout waiting for response from db-replica
+2026-12-02 14:34:00 INFO Service postgresql démarré
+2026-12-02 14:34:11 INFO Service postgresql démarré
+2026-12-02 14:34:22 WARN Utilisation mémoire à 75%
+2026-12-02 14:34:28 INFO Connexion réussie pour user alice
+2026-12-02 14:34:35 INFO Service nginx démarré
+2026-12-02 14:34:45 WARN Utilisation mémoire à 99%
+2026-12-02 14:34:56 Failed password for admin from 192.168.1.29
+2026-12-02 14:35:14 INFO Service nginx démarré
+2026-12-02 14:35:34 ERROR Connexion refusée pour user bob
+2026-12-02 14:35:51 INFO Requête traitée en 3827ms
+2026-12-02 14:35:57 INFO Service nginx démarré
+2026-12-02 14:36:02 INFO Requête traitée en 1023ms
+2026-12-02 14:36:13 WARN Certificat expire dans 4 jours
+2026-12-02 14:36:32 INFO Requête traitée en 1750ms
+2026-12-02 14:36:51 WARN Utilisation mémoire à 88%
+2026-12-02 14:36:57 INFO Connexion réussie pour user backup
+2026-12-02 14:37:07 Failed password for root from 10.0.0.73
+2026-12-02 14:37:15 INFO Service cron démarré
+2026-12-02 14:37:27 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 14:37:41 INFO Service postgresql démarré
+2026-12-02 14:37:58 INFO Fichier syslog sauvegardé
+2026-12-02 14:38:10 INFO Service cron démarré
+2026-12-02 14:38:29 INFO Service postgresql démarré
+2026-12-02 14:38:47 timeout waiting for response from storage-02
+2026-12-02 14:38:53 timeout waiting for response from api-gateway
+2026-12-02 14:39:01 INFO Requête traitée en 4970ms
+2026-12-02 14:39:07 ERROR Fichier introuvable : /var/log/error.log
+2026-12-02 14:39:25 INFO Service postgresql démarré
+2026-12-02 14:39:45 INFO Requête traitée en 4439ms
+2026-12-02 14:39:51 WARN Utilisation mémoire à 93%
+2026-12-02 14:39:56 WARN Utilisation mémoire à 65%
+2026-12-02 14:40:14 INFO Service ssh démarré
+2026-12-02 14:40:32 WARN Certificat expire dans 7 jours
+2026-12-02 14:40:38 INFO Connexion réussie pour user admin
+2026-12-02 14:40:44 INFO Service ssh démarré
+2026-12-02 14:40:49 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 14:41:08 WARN Utilisation mémoire à 91%
+2026-12-02 14:41:24 WARN Utilisation mémoire à 66%
+2026-12-02 14:41:43 timeout waiting for response from db-primary
+2026-12-02 14:41:55 INFO Fichier access.log sauvegardé
+2026-12-02 14:42:14 Failed password for bob from 192.168.1.195
+2026-12-02 14:42:21 INFO Connexion réussie pour user root
+2026-12-02 14:42:29 WARN Utilisation mémoire à 97%
+2026-12-02 14:42:43 INFO Fichier auth.log sauvegardé
+2026-12-02 14:42:51 Failed password for backup from 192.168.1.2
+2026-12-02 14:43:05 INFO Connexion réussie pour user webmaster
+2026-12-02 14:43:12 WARN Utilisation mémoire à 98%
+2026-12-02 14:43:28 INFO Requête traitée en 4822ms
+2026-12-02 14:43:45 WARN Certificat expire dans 27 jours
+2026-12-02 14:43:54 INFO Connexion réussie pour user backup
+2026-12-02 14:44:02 ERROR Connexion refusée pour user bob
+2026-12-02 14:44:15 INFO Requête traitée en 3885ms
+2026-12-02 14:44:23 INFO Service redis démarré
+2026-12-02 14:44:33 ERROR Timeout de la base de données après 1190ms
+2026-12-02 14:44:49 WARN Utilisation mémoire à 88%
+2026-12-02 14:45:09 ERROR Timeout de la base de données après 3338ms
+2026-12-02 14:45:18 Failed password for bob from 192.168.1.178
+2026-12-02 14:45:36 INFO Requête traitée en 752ms
+2026-12-02 14:45:55 INFO Service nginx démarré
+2026-12-02 14:46:03 Failed password for bob from 192.168.1.42
+2026-12-02 14:46:21 WARN Utilisation mémoire à 87%
+2026-12-02 14:46:29 INFO Requête traitée en 1998ms
+2026-12-02 14:46:44 WARN Utilisation mémoire à 95%
+2026-12-02 14:47:00 INFO Fichier access.log sauvegardé
+2026-12-02 14:47:05 timeout during handshake with db-replica
+2026-12-02 14:47:21 Failed password for root from 10.0.0.168
+2026-12-02 14:47:39 Failed password for root from 192.168.1.83
+2026-12-02 14:47:50 INFO Service nginx démarré
+2026-12-02 14:48:00 INFO Service cron démarré
+2026-12-02 14:48:16 INFO Requête traitée en 2735ms
+2026-12-02 14:48:34 INFO Service nginx démarré
+2026-12-02 14:48:40 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 14:48:58 timeout during handshake with db-primary
+2026-12-02 14:49:12 Failed password for root from 10.0.0.14
+2026-12-02 14:49:24 WARN Certificat expire dans 23 jours
+2026-12-02 14:49:30 INFO Connexion réussie pour user root
+2026-12-02 14:49:38 WARN Certificat expire dans 13 jours
+2026-12-02 14:49:43 Failed password for root from 10.0.0.54
+2026-12-02 14:49:54 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 14:50:02 WARN Certificat expire dans 4 jours
+2026-12-02 14:50:09 WARN Certificat expire dans 10 jours
+2026-12-02 14:50:18 INFO Requête traitée en 4948ms
+2026-12-02 14:50:34 WARN Certificat expire dans 26 jours
+2026-12-02 14:50:48 timeout during handshake with api-gateway
+2026-12-02 14:50:56 INFO Connexion réussie pour user webmaster
+2026-12-02 14:51:01 Failed password for alice from 192.168.1.120
+2026-12-02 14:51:06 INFO Service redis démarré
+2026-12-02 14:51:12 INFO Connexion réussie pour user bob
+2026-12-02 14:51:23 WARN Certificat expire dans 29 jours
+2026-12-02 14:51:42 INFO Requête traitée en 2983ms
+2026-12-02 14:52:02 timeout during handshake with db-primary
+2026-12-02 14:52:10 INFO Fichier syslog sauvegardé
+2026-12-02 14:52:16 timeout during handshake with api-gateway
+2026-12-02 14:52:30 WARN Utilisation mémoire à 72%
+2026-12-02 14:52:43 timeout waiting for response from db-primary
+2026-12-02 14:52:50 INFO Service ssh démarré
+2026-12-02 14:52:59 INFO Service postgresql démarré
+2026-12-02 14:53:14 ERROR Connexion refusée pour user root
+2026-12-02 14:53:23 WARN Utilisation mémoire à 79%
+2026-12-02 14:53:30 ERROR Connexion refusée pour user bob
+2026-12-02 14:53:36 INFO Service postgresql démarré
+2026-12-02 14:53:56 Failed password for root from 10.0.0.55
+2026-12-02 14:54:05 INFO Service nginx démarré
+2026-12-02 14:54:11 Failed password for backup from 192.168.1.160
+2026-12-02 14:54:22 Failed password for alice from 192.168.1.152
+2026-12-02 14:54:33 WARN Certificat expire dans 19 jours
+2026-12-02 14:54:46 INFO Connexion réussie pour user alice
+2026-12-02 14:55:05 INFO Connexion réussie pour user bob
+2026-12-02 14:55:17 timeout waiting for response from db-primary
+2026-12-02 14:55:29 INFO Requête traitée en 1742ms
+2026-12-02 14:55:37 WARN Certificat expire dans 26 jours
+2026-12-02 14:55:50 WARN Certificat expire dans 20 jours
+2026-12-02 14:56:05 INFO Requête traitée en 2634ms
+2026-12-02 14:56:12 INFO Requête traitée en 1039ms
+2026-12-02 14:56:26 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:56:32 Failed password for admin from 192.168.1.15
+2026-12-02 14:56:48 INFO Requête traitée en 1509ms
+2026-12-02 14:57:05 INFO Service postgresql démarré
+2026-12-02 14:57:13 timeout during handshake with storage-02
+2026-12-02 14:57:27 Failed password for root from 10.0.0.52
+2026-12-02 14:57:40 WARN Utilisation mémoire à 94%
+2026-12-02 14:57:54 INFO Fichier access.log sauvegardé
+2026-12-02 14:58:12 INFO Service nginx démarré
+2026-12-02 14:58:26 INFO Connexion réussie pour user admin
+2026-12-02 14:58:41 WARN Utilisation mémoire à 86%
+2026-12-02 14:58:47 timeout during handshake with storage-02
+2026-12-02 14:58:58 INFO Requête traitée en 2527ms
+2026-12-02 14:59:10 INFO Fichier error.log sauvegardé
+2026-12-02 14:59:21 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 14:59:37 WARN Certificat expire dans 20 jours
+2026-12-02 14:59:51 INFO Requête traitée en 3079ms
+2026-12-02 15:00:09 INFO Fichier auth.log sauvegardé
+2026-12-02 15:00:25 INFO Requête traitée en 4178ms
+2026-12-02 15:00:30 INFO Service postgresql démarré
+2026-12-02 15:00:48 Failed password for root from 10.0.0.38
+2026-12-02 15:01:02 INFO Requête traitée en 4785ms
+2026-12-02 15:01:09 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 15:01:14 Failed password for webmaster from 192.168.1.37
+2026-12-02 15:01:34 INFO Fichier syslog sauvegardé
+2026-12-02 15:01:51 INFO Connexion réussie pour user admin
+2026-12-02 15:02:02 INFO Service cron démarré
+2026-12-02 15:02:18 INFO Connexion réussie pour user backup
+2026-12-02 15:02:35 INFO Connexion réussie pour user bob
+2026-12-02 15:02:53 ERROR Connexion refusée pour user bob
+2026-12-02 15:03:13 WARN Utilisation mémoire à 88%
+2026-12-02 15:03:23 INFO Service ssh démarré
+2026-12-02 15:03:38 WARN Utilisation mémoire à 96%
+2026-12-02 15:03:58 timeout during handshake with db-replica
+2026-12-02 15:04:10 INFO Requête traitée en 1128ms
+2026-12-02 15:04:16 INFO Service cron démarré
+2026-12-02 15:04:26 INFO Service nginx démarré
+2026-12-02 15:04:43 ERROR Connexion refusée pour user root
+2026-12-02 15:04:51 INFO Requête traitée en 2997ms
+2026-12-02 15:05:04 WARN Utilisation mémoire à 88%
+2026-12-02 15:05:12 INFO Requête traitée en 2316ms
+2026-12-02 15:05:28 WARN Utilisation mémoire à 65%
+2026-12-02 15:05:46 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 15:05:57 timeout waiting for response from db-replica
+2026-12-02 15:06:12 INFO Requête traitée en 3761ms
+2026-12-02 15:06:20 timeout waiting for response from db-replica
+2026-12-02 15:06:34 INFO Service postgresql démarré
+2026-12-02 15:06:41 INFO Requête traitée en 3709ms
+2026-12-02 15:06:58 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 15:07:09 Failed password for root from 10.0.0.242
+2026-12-02 15:07:14 INFO Fichier syslog sauvegardé
+2026-12-02 15:07:33 WARN Utilisation mémoire à 72%
+2026-12-02 15:07:51 INFO Requête traitée en 1623ms
+2026-12-02 15:08:08 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 15:08:25 INFO Connexion réussie pour user bob
+2026-12-02 15:08:39 INFO Connexion réussie pour user admin
+2026-12-02 15:08:55 INFO Connexion réussie pour user backup
+2026-12-02 15:09:06 INFO Service ssh démarré
+2026-12-02 15:09:11 WARN Certificat expire dans 24 jours
+2026-12-02 15:09:28 WARN Utilisation mémoire à 78%
+2026-12-02 15:09:38 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 15:09:46 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 15:09:55 INFO Requête traitée en 1543ms
+2026-12-02 15:10:14 INFO Connexion réussie pour user backup
+2026-12-02 15:10:33 ERROR Connexion refusée pour user webmaster
+2026-12-02 15:10:52 WARN Utilisation mémoire à 76%
+2026-12-02 15:11:05 WARN Utilisation mémoire à 93%
+2026-12-02 15:11:23 ERROR Timeout de la base de données après 1097ms
+2026-12-02 15:11:34 ERROR Connexion refusée pour user root
+2026-12-02 15:11:46 INFO Fichier backup.tar.gz sauvegardé
+2026-12-02 15:11:51 INFO Fichier auth.log sauvegardé
+2026-12-02 15:12:00 INFO Fichier auth.log sauvegardé
+2026-12-02 15:12:06 WARN Utilisation mémoire à 99%
+2026-12-02 15:12:24 ERROR Timeout de la base de données après 2377ms
+2026-12-02 15:12:43 INFO Connexion réussie pour user root
+2026-12-02 15:12:56 timeout waiting for response from storage-02
+2026-12-02 15:13:02 Failed password for admin from 192.168.1.62
+2026-12-02 15:13:21 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 15:13:41 INFO Connexion réussie pour user root
+2026-12-02 15:13:56 timeout during handshake with storage-02
+2026-12-02 15:14:09 ERROR Timeout de la base de données après 628ms
+2026-12-02 15:14:18 INFO Connexion réussie pour user alice
+2026-12-02 15:14:35 WARN Utilisation mémoire à 66%
+2026-12-02 15:14:42 WARN Certificat expire dans 7 jours
+2026-12-02 15:14:48 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 15:15:04 INFO Requête traitée en 338ms
+2026-12-02 15:15:12 INFO Requête traitée en 3751ms
+2026-12-02 15:15:29 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 15:15:47 INFO Service redis démarré
+2026-12-02 15:15:56 WARN Certificat expire dans 30 jours
+2026-12-02 15:16:01 WARN Certificat expire dans 29 jours
+2026-12-02 15:16:09 ERROR Fichier introuvable : /var/log/syslog
+2026-12-02 15:16:29 WARN Certificat expire dans 11 jours
+2026-12-02 15:16:40 Failed password for bob from 192.168.1.57
+2026-12-02 15:16:55 WARN Certificat expire dans 2 jours
+2026-12-02 15:17:05 timeout waiting for response from db-primary
+2026-12-02 15:17:12 WARN Utilisation mémoire à 96%
+2026-12-02 15:17:32 ERROR Connexion refusée pour user alice
+2026-12-02 15:17:45 WARN Certificat expire dans 13 jours
+2026-12-02 15:17:54 WARN Utilisation mémoire à 68%
+2026-12-02 15:18:10 WARN Utilisation mémoire à 99%
+2026-12-02 15:18:27 INFO Service redis démarré
+2026-12-02 15:18:44 WARN Certificat expire dans 4 jours
+2026-12-02 15:18:49 INFO Fichier error.log sauvegardé
+2026-12-02 15:19:04 WARN Certificat expire dans 19 jours
+2026-12-02 15:19:11 WARN Certificat expire dans 8 jours
+2026-12-02 15:19:17 INFO Service postgresql démarré
+2026-12-02 15:19:30 INFO Connexion réussie pour user admin
+2026-12-02 15:19:37 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 15:19:49 timeout waiting for response from api-gateway
+2026-12-02 15:20:04 WARN Certificat expire dans 26 jours
+2026-12-02 15:20:14 WARN Certificat expire dans 18 jours
+2026-12-02 15:20:25 INFO Service cron démarré
+2026-12-02 15:20:42 Failed password for root from 10.0.0.249
+2026-12-02 15:20:52 Failed password for root from 10.0.0.108
+2026-12-02 15:21:05 INFO Requête traitée en 2267ms
+2026-12-02 15:21:15 INFO Fichier access.log sauvegardé
+2026-12-02 15:21:32 INFO Fichier access.log sauvegardé
+2026-12-02 15:21:37 INFO Service cron démarré
+2026-12-02 15:21:52 INFO Connexion réussie pour user backup
+2026-12-02 15:22:06 WARN Utilisation mémoire à 97%
+2026-12-02 15:22:11 timeout during handshake with api-gateway
+2026-12-02 15:22:23 timeout waiting for response from api-gateway
+2026-12-02 15:22:41 WARN Certificat expire dans 15 jours
+2026-12-02 15:22:47 INFO Service postgresql démarré
+2026-12-02 15:23:02 INFO Connexion réussie pour user root
+2026-12-02 15:23:14 timeout waiting for response from cache-01
+2026-12-02 15:23:34 WARN Utilisation mémoire à 71%
+2026-12-02 15:23:44 WARN Utilisation mémoire à 66%
+2026-12-02 15:23:56 WARN Certificat expire dans 27 jours
+2026-12-02 15:24:06 ERROR Fichier introuvable : /var/log/access.log
+2026-12-02 15:24:23 ERROR Timeout de la base de données après 2791ms
+2026-12-02 15:24:34 WARN Certificat expire dans 20 jours
+2026-12-02 15:24:45 timeout waiting for response from db-replica
+2026-12-02 15:24:58 INFO Connexion réussie pour user admin
+2026-12-02 15:25:04 INFO Requête traitée en 2908ms
+2026-12-02 15:25:12 Failed password for root from 192.168.1.52
+2026-12-02 15:25:31 WARN Utilisation mémoire à 68%
+2026-12-02 15:25:45 INFO Service redis démarré
+2026-12-02 15:26:02 Failed password for bob from 192.168.1.188
+2026-12-02 15:26:12 timeout during handshake with db-primary
+2026-12-02 15:26:21 INFO Fichier auth.log sauvegardé
+2026-12-02 15:26:39 Failed password for root from 10.0.0.90
+2026-12-02 15:26:51 WARN Utilisation mémoire à 74%
+2026-12-02 15:27:08 ERROR Timeout de la base de données après 2097ms
+2026-12-02 15:27:17 INFO Requête traitée en 2892ms
+2026-12-02 15:27:25 ERROR Connexion refusée pour user root
+2026-12-02 15:27:36 INFO Fichier syslog sauvegardé
+2026-12-02 15:27:54 INFO Connexion réussie pour user webmaster
+2026-12-02 15:28:06 INFO Service cron démarré
+2026-12-02 15:28:21 Failed password for admin from 192.168.1.57
+2026-12-02 15:28:29 INFO Service postgresql démarré
+2026-12-02 15:28:40 Failed password for root from 10.0.0.116
+2026-12-02 15:28:56 ERROR Timeout de la base de données après 2405ms
+2026-12-02 15:29:09 INFO Requête traitée en 4494ms
+2026-12-02 15:29:16 WARN Certificat expire dans 14 jours
+2026-12-02 15:29:24 INFO Requête traitée en 3371ms
+2026-12-02 15:29:39 INFO Requête traitée en 2078ms
+2026-12-02 15:29:51 WARN Certificat expire dans 5 jours
+2026-12-02 15:30:05 WARN Certificat expire dans 18 jours
+2026-12-02 15:30:16 INFO Requête traitée en 4805ms
+2026-12-02 15:30:33 ERROR Timeout de la base de données après 2138ms
+2026-12-02 15:30:41 ERROR Fichier introuvable : /var/log/backup.tar.gz
+2026-12-02 15:30:46 ERROR Timeout de la base de données après 2479ms
+2026-12-02 15:31:00 WARN Certificat expire dans 1 jours
+2026-12-02 15:31:07 INFO Connexion réussie pour user alice
+2026-12-02 15:31:17 INFO Service postgresql démarré
+2026-12-02 15:31:30 INFO Connexion réussie pour user bob
+2026-12-02 15:31:39 INFO Requête traitée en 1539ms
+2026-12-02 15:31:44 INFO Requête traitée en 4966ms
+2026-12-02 15:31:49 INFO Fichier auth.log sauvegardé
+2026-12-02 15:32:06 ERROR Connexion refusée pour user bob
+2026-12-02 15:32:17 WARN Certificat expire dans 26 jours
+2026-12-02 15:32:37 ERROR Fichier introuvable : /var/log/auth.log
+2026-12-02 15:32:52 WARN Certificat expire dans 7 jours
+2026-12-02 15:33:03 WARN Certificat expire dans 6 jours
