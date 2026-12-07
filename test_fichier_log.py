@@ -1,4 +1,3 @@
-import rapport
 fichier = "exemple.log"
 num_ligne = 0
 nb_error = 0
