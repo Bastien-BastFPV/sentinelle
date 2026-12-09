@@ -4,7 +4,7 @@ import detection
 import rapport
 
 
-def script_lecture():
+def main():
     # 1. Vérifier les arguments
     if len(sys.argv) < 2:
         print("Usage : python sentinel.py <fichier.log>")
@@ -26,3 +26,5 @@ def script_lecture():
 
     # 6. Écrire le rapport
     rapport.rapport(resultats)
+if __name__ == "__main__":
+    main()
