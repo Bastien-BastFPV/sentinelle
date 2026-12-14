@@ -5,38 +5,39 @@ nb_failed = 0
 nb_timeout = 0
 nb_warning = 0
 nb_info = 0
+MOTIFS = ["ERROR", "Failed password", "timeout", "warn", "info"]
 #verifier les erreurs:
 def error_test(ligne, num_ligne):
     global nb_error, nb_failed, nb_timeout, nb_warning, nb_info
-    if "error connexion refusée" in ligne.lower() or "error fichier introuvable" in ligne.lower() or "error timeout de la base de données" in ligne.lower():
+    if MOTIFS[0].lower() in ligne.lower():
         nb_error += 1
         print(f"l.{num_ligne}: {ligne}")
 
 #verifier les failed:
 def failed_test(ligne, num_ligne):
     global nb_error, nb_failed, nb_timeout, nb_warning, nb_info
-    if "failed password for root" in ligne.lower() or "failed password" in ligne.lower():
+    if MOTIFS[1].lower() in ligne.lower():
         nb_failed += 1
         print(f"l.{num_ligne}: {ligne}")
 
 #verifier les timeout:
 def timeout_test(ligne, num_ligne):
     global nb_error, nb_failed, nb_timeout, nb_warning, nb_info
-    if "timeout waiting for response" in ligne.lower() or "timeout during handshake" in ligne.lower():
+    if MOTIFS[2].lower() in ligne.lower():
         nb_timeout += 1
         print(f"l.{num_ligne}: {ligne}")
 
 #verifier les warn:
 def warn_test(ligne, num_ligne):
     global nb_error, nb_failed, nb_timeout, nb_warning, nb_info
-    if "warn utilisation mémoire" in ligne.lower() or "warn certificat expire" in ligne.lower():
+    if MOTIFS[3].lower() in ligne.lower():
         nb_warning += 1
         print(f"l.{num_ligne}: {ligne}")
 
 #verifier les info:
 def info_test(ligne, num_ligne):
     global nb_error, nb_failed, nb_timeout, nb_warning, nb_info
-    if "info connexion réussie" in ligne.lower() or "info requête traitée" in ligne.lower() or "info service" in ligne.lower() or "info fichier" in ligne.lower():
+    if MOTIFS[4].lower() in ligne.lower():
         nb_info += 1
         print(f"l.{num_ligne}: {ligne}")
 
