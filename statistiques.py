@@ -3,7 +3,7 @@
 # Rôle : calculer des statistiques avancées sur les incidents d'un log.
 
 from datetime import datetime
-from detection import MOTIFS
+from test_fichier_log import MOTIFS
 with open("exemple.log", "w", encoding="utf-8") as fichier:
 
 def extraire_timestamp(ligne):
