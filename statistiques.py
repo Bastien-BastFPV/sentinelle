@@ -1,5 +1,5 @@
 # statistiques.py
-# Bonus semaine 4 — Responsable : [Prénom Nom]
+# Bonus semaine 4 — Responsable : [Bastien FLeury]
 # Rôle : calculer des statistiques avancées sur les incidents d'un log.
 
 from datetime import datetime
@@ -7,12 +7,6 @@ from test_fichier_log import MOTIFS
 with open("exemple.log", "w", encoding="utf-8") as fichier:
 
 def extraire_timestamp(ligne):
-
-
-
-
-
-
     """
     Extrait la date/heure d'une ligne de log.
     Renvoie un objet datetime, ou None si la ligne ne commence pas par un timestamp.
