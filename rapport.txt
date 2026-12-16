@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 [14.12.2026 09:43:07] ERROR : 75 occurrence(s)
 [14.12.2026 09:43:07] Failed password : 56 occurrence(s)
 [14.12.2026 09:43:07] timeout : 53 occurrence(s)
 [14.12.2026 09:43:07] WARNING : 140 occurrence(s)
 [14.12.2026 09:43:07] INFO : 276 occurrence(s)
+=======
+[09.12.2026 13:47:40] ERROR : 75 occurrence(s)
+[09.12.2026 13:47:40] Failed password : 56 occurrence(s)
+[09.12.2026 13:47:40] timeout : 53 occurrence(s)
+[09.12.2026 13:47:40] WARNING : 140 occurrence(s)
+[09.12.2026 13:47:40] INFO : 276 occurrence(s)
+>>>>>>> cb7b6cf94ec9e75797373aa5d57ff74ee31a22e4
