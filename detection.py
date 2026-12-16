@@ -33,3 +33,4 @@ if (sys.version_info.major == 3 and somme == 55):
 else:
     print(" RESULTAT: Installation pas OK - tu peux pas continuer.")
 print("===================================================")
+
