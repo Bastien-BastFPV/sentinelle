@@ -1,0 +1,33 @@
+===== STATISTIQUES SENTINEL =====
+
+REPARTITION PAR HEURE
+
+HEURE DE POINTE
+Aucun incident enregistré.
+
+INTERVALLES ENTRE INCIDENTS
+
+Motif : ERROR
+Nombre d'intervalles : 0
+Moyenne : 0.00 secondes
+Ecart-type : 0.00 secondes
+
+Motif : Failed password
+Nombre d'intervalles : 0
+Moyenne : 0.00 secondes
+Ecart-type : 0.00 secondes
+
+Motif : timeout
+Nombre d'intervalles : 0
+Moyenne : 0.00 secondes
+Ecart-type : 0.00 secondes
+
+Motif : warn
+Nombre d'intervalles : 0
+Moyenne : 0.00 secondes
+Ecart-type : 0.00 secondes
+
+Motif : info
+Nombre d'intervalles : 0
+Moyenne : 0.00 secondes
+Ecart-type : 0.00 secondes

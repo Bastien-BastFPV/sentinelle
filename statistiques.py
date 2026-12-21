@@ -1,87 +1,138 @@
 # statistiques.py
-# Bonus semaine 4 — Responsable : [Bastien FLeury]
-# Rôle : calculer des statistiques avancées sur les incidents d'un log.
+# Bonus semaine 4
+# Responsable : Bastien Fleury
 
 from datetime import datetime
 from test_fichier_log import MOTIFS
-with open("exemple.log", "w", encoding="utf-8") as fichier:
+import math
+
 
 def extraire_timestamp(ligne):
-    """
-    Extrait la date/heure d'une ligne de log.
-    Renvoie un objet datetime, ou None si la ligne ne commence pas par un timestamp.
+    debut = ligne[:19]
 
-    Format attendu en début de ligne : "2026-11-04 12:05:10"
-    Indice : les 19 premiers caractères de la ligne.
-    """
-    # À COMPLÉTER
-    # 1. Prendre ligne[:19]
-    # 2. Essayer datetime.strptime(debut, "%Y-%m-%d %H:%M:%S")
-    # 3. En cas d'erreur (ValueError), renvoyer None
-    pass
+    try:
+        return datetime.strptime(debut, "%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        return None
 
 
 def repartition_horaire(lignes):
-    """
-    Renvoie un dictionnaire {heure: nombre_incidents} où heure est un entier 0-23.
-    Ne compter que les lignes qui contiennent au moins un motif de MOTIFS.
-    """
-    # À COMPLÉTER
-    # Pour chaque ligne :
-    #   - si aucun motif de MOTIFS n'est dans la ligne, passer
-    #   - extraire le timestamp
-    #   - si timestamp est None, passer
-    #   - incrémenter repartition[timestamp.hour]
-    pass
+    repartition = {}
+
+    for ligne in lignes:
+        if not any(motif in ligne for motif in MOTIFS):
+            continue
+
+        timestamp = extraire_timestamp(ligne)
+
+        if timestamp is None:
+            continue
+
+        heure = timestamp.hour
+        repartition[heure] = repartition.get(heure, 0) + 1
+
+    return repartition
 
 
 def intervalles_pour_motif(lignes, motif):
-    """
-    Renvoie la liste des intervalles (en secondes) entre deux occurrences
-    consécutives du motif donné.
-    Exemple : si le motif apparaît à 10:00:00, 10:00:30 et 10:01:00,
-    la liste renvoyée est [30.0, 30.0].
-    """
-    # À COMPLÉTER
-    # 1. Construire la liste des timestamps des lignes contenant motif
-    # 2. Trier cette liste (au cas où)
-    # 3. Pour i de 1 à len(timestamps)-1 :
-    #       intervalle = (timestamps[i] - timestamps[i-1]).total_seconds()
-    #       ajouter à la liste
-    pass
+    timestamps = []
+
+    for ligne in lignes:
+        if motif in ligne:
+            timestamp = extraire_timestamp(ligne)
+
+            if timestamp is not None:
+                timestamps.append(timestamp)
+
+    timestamps.sort()
+
+    intervalles = []
+
+    for i in range(1, len(timestamps)):
+        intervalle = (
+            timestamps[i] - timestamps[i - 1]
+        ).total_seconds()
+
+        intervalles.append(intervalle)
+
+    return intervalles
 
 
 def moyenne(valeurs):
-    """Moyenne arithmétique. Renvoie 0.0 si la liste est vide."""
-    # À COMPLÉTER
-    pass
+    if len(valeurs) == 0:
+        return 0.0
+
+    return sum(valeurs) / len(valeurs)
 
 
 def ecart_type(valeurs):
-    """
-    Écart-type (population). Renvoie 0.0 si la liste a moins de 2 éléments.
-    Formule : sqrt( sum((x - moyenne)**2) / N )
-    Indice : import math, math.sqrt(...)
-    """
-    # À COMPLÉTER
-    pass
+    if len(valeurs) < 2:
+        return 0.0
+
+    moy = moyenne(valeurs)
+
+    variance = sum((x - moy) ** 2 for x in valeurs) / len(valeurs)
+
+    return math.sqrt(variance)
 
 
 def heure_de_pointe(repartition):
-    """
-    Renvoie l'heure (int) avec le plus d'incidents, ou None si la répartition est vide.
-    En cas d'égalité, renvoyer la plus petite heure.
-    """
-    # À COMPLÉTER
-    pass
+    if not repartition:
+        return None
+
+    return min(
+        repartition,
+        key=lambda heure: (-repartition[heure], heure)
+    )
 
 
 def ecrire_statistiques(lignes, chemin_sortie="statistiques.txt"):
-    """
-    Écrit un rapport statistique dans le fichier de sortie.
-    Format attendu : voir l'exemple ci-dessous.
-    """
-    # À COMPLÉTER
-    # Utiliser repartition_horaire, intervalles_pour_motif, moyenne, ecart_type,
-    # heure_de_pointe, puis écrire dans le fichier.
-    pass
+
+    repartition = repartition_horaire(lignes)
+
+    with open(chemin_sortie, "w", encoding="utf-8") as fichier:
+
+        fichier.write("===== STATISTIQUES SENTINEL =====\n\n")
+
+        fichier.write("REPARTITION PAR HEURE\n")
+
+        for heure in sorted(repartition):
+            fichier.write(
+                f"{heure:02d}h : {repartition[heure]} incident(s)\n"
+            )
+
+        pointe = heure_de_pointe(repartition)
+
+        fichier.write("\nHEURE DE POINTE\n")
+
+        if pointe is None:
+            fichier.write("Aucun incident enregistré.\n")
+        else:
+            fichier.write(
+                f"Heure de pointe : {pointe:02d}h "
+                f"({repartition[pointe]} incident(s))\n"
+            )
+
+        fichier.write("\nINTERVALLES ENTRE INCIDENTS\n")
+
+        for motif in MOTIFS:
+            intervalles = intervalles_pour_motif(lignes, motif)
+
+            fichier.write(f"\nMotif : {motif}\n")
+            fichier.write(f"Nombre d'intervalles : {len(intervalles)}\n")
+            fichier.write(f"Moyenne : {moyenne(intervalles):.2f} secondes\n")
+            fichier.write(f"Ecart-type : {ecart_type(intervalles):.2f} secondes\n")
+
+
+if __name__ == "__main__":
+
+    try:
+        with open("evenements.log", "r", encoding="utf-8") as fichier:
+            lignes = fichier.readlines()
+
+    except FileNotFoundError:
+        lignes = []
+
+    ecrire_statistiques(lignes)
+
+    print("Statistiques écrites dans statistiques.txt")

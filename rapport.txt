@@ -1,0 +1,5 @@
+[21.12.2026 09:32:32] ERROR : 79 occurrence(s)
+[21.12.2026 09:32:32] Failed password : 56 occurrence(s)
+[21.12.2026 09:32:32] timeout : 75 occurrence(s)
+[21.12.2026 09:32:32] WARNING : 140 occurrence(s)
+[21.12.2026 09:32:32] INFO : 276 occurrence(s)
